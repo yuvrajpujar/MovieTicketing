@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: movie-ticketing-service
+  profiles:
+    active: local
+
+# Default configs, overridden by profiles
+cache:
+  type: simple
+jwt:
+  expiration: 86400000
